@@ -1,6 +1,7 @@
 import todosData from "../../../todos.json";
-console.log(todosData);
+
 export function GET() {
+
   return Response.json(todosData);
   // return new Response(JSON.stringify(todosData), {
   //   headers: {
@@ -9,4 +10,5 @@ export function GET() {
   //   status:200,
   //   statusText:"ProCoddr"
   // });
+
 }
